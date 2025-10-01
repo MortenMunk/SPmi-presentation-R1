@@ -46,3 +46,4 @@
 .mtc
 build/
 /.direnv
+.latexrun*
